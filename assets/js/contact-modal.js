@@ -63,8 +63,6 @@
     }
   };
 
-  var PATH_PREFIX = location.pathname.indexOf("/privacy-policy") === 0 ? "../" : "";
-
   var modalEl = null;
   var modalInstance = null;
   var formRequested = false;
@@ -76,7 +74,7 @@
       '    <div class="modal-content">',
       '      <div class="modal-header">',
       '        <div>',
-      '          <img class="v-modal-mark" src="' + PATH_PREFIX + 'assets/img/vantiro-logo-light.png" alt="Vantiro" width="142" height="34" />',
+      '          <img class="v-modal-mark" src="/assets/img/vantiro-logo-light.png" alt="Vantiro" width="142" height="34" />',
       '          <h2 class="v-modal-title" id="vContactTitle">Talk to an expert</h2>',
       '          <p class="v-modal-sub" id="vContactSub"></p>',
       '        </div>',

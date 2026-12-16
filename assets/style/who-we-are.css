@@ -1,25 +1,76 @@
+.who-page{
+  height: auto;
+  min-height: 100vh;
+  min-height: 100svh;
+}
 .who-we-are{
-  padding-block: clamp(2.5rem, 7vw, 6.5rem);
+  padding-block: clamp(2.5rem, 5.5vw, 5.5rem);
+  background-image: radial-gradient(ellipse at 86% 20%, rgba(0,249,206,.08), transparent 56%);
 }
 .who-we-are h1{
-  font-size: clamp(2.2rem, 4.2vw, 3.75rem);
+  font-size: clamp(2.05rem, 3.65vw, 3.25rem);
   line-height: 1.08;
   letter-spacing: -.04em;
+  text-wrap: balance;
 }
 .who-we-are .intro{
-  max-width: 46ch;
+  max-width: 49ch;
   font-size: clamp(1.05rem, 1.4vw, 1.2rem);
+  text-wrap: pretty;
+}
+.who-overview{
+  font-size: .95rem;
+}
+.who-detail{
+  padding: clamp(.85rem, 2vw, 1.15rem) .35rem;
+}
+.who-detail:first-child{
+  padding-top: .35rem;
+}
+.who-detail + .who-detail{
+  border-top: 1px solid var(--bl-border);
+}
+.who-detail p{
+  text-wrap: pretty;
+}
+.who-icon{
+  display: grid;
+  place-items: center;
+  flex: 0 0 auto;
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: 12px;
+  background: rgba(0,122,102,.08);
+  color: var(--v-accent-on-light);
+  font-size: 1.125rem;
 }
 .who-we-are .office{
-  background: #e9f8f5;
-  border-color: rgba(0,122,102,.24);
-}
-.office a{
-  color: var(--v-accent-on-light);
-  text-underline-offset: .18em;
-}
-.office a:hover{
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center;
+  gap: .75rem;
+  padding: .8rem;
+  border: 1px solid rgba(0,122,102,.24);
+  border-radius: 14px;
+  background: rgba(0,122,102,.06);
   color: var(--bl-ink);
+}
+.office address,
+.office-arrow{
+  color: var(--v-accent-on-light);
+}
+.office:hover,
+.office:focus-visible{
+  border-color: var(--v-accent-on-light);
+}
+.office:focus-visible{
+  outline: 2px solid var(--v-accent-on-light);
+  outline-offset: 3px;
+}
+.office:hover address,
+.office:focus-visible address{
+  text-decoration: underline;
+  text-underline-offset: .18em;
 }
 #topNav .nav-link[aria-current="page"]{
   font-weight: 700;
