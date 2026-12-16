@@ -9,14 +9,6 @@
   color: var(--v-muted);
   max-width: 56ch;
 }
-.section-kicker{
-  color: rgba(255,255,255,.78);
-  font-weight: 650;
-  letter-spacing: .04em;
-  text-transform: uppercase;
-  font-size: .82rem;
-}
-
 /* Hero */
 .hero-card{
   position: relative;
@@ -32,17 +24,6 @@
 }
 .hero-card > *{ position: relative; z-index: 1; }
 
-.stat{
-  border: 1px solid rgba(255,255,255,.10);
-  background: rgba(0,0,0,.18);
-  border-radius: 14px;
-  padding: 1rem;
-  height: 100%;
-}
-.stat .bi{
-  color: var(--v-accent);
-  font-size: 1.25rem;
-}
 a.stat{
   color: inherit;
   transition: border-color .15s ease, background .15s ease;

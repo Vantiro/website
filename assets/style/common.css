@@ -177,6 +177,25 @@ body{
 .text-muted-v{ color: var(--v-muted) !important; }
 .text-accent{ color: var(--v-accent) !important; }
 .heading-tight{ letter-spacing:-0.03em; }
+.section-kicker{
+  color: rgba(255,255,255,.78);
+  font-weight: 650;
+  letter-spacing: .04em;
+  text-transform: uppercase;
+  font-size: .82rem;
+}
+
+.stat{
+  border: 1px solid rgba(255,255,255,.10);
+  background: rgba(0,0,0,.18);
+  border-radius: 14px;
+  padding: 1rem;
+  height: 100%;
+}
+.stat .bi{
+  color: var(--v-accent);
+  font-size: 1.25rem;
+}
 
 /* Bullets */
 .v-list li{
